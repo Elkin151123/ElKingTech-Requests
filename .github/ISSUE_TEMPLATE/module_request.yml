@@ -1,0 +1,56 @@
+name: "Solicitar Nuevo Módulo o Función / Module & Feature Request"
+description: "¿Necesitas algún módulo o mejora en especial? Envíame tu idea / Need a custom module or feature? Submit your idea"
+title: "[Solicitud / Request]: "
+labels: ["module-request", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        💡 **¿Necesitas algún módulo o algo en especial? Con gusto te ayudo.**
+        Describe tu idea para cualquier módulo nuevo, ajuste visual o compatibilidad (Android 13–16).
+        *Need a specific Android module, system tweak, or device compatibility? Describe your idea below!*
+
+  - type: input
+    id: idea_title
+    attributes:
+      label: "Nombre de la idea o módulo / Module or Idea Name"
+      placeholder: "Ej / e.g.: Dynamic Island XOS, Custom Lockscreen Clock, Volume Styles..."
+    validations:
+      required: true
+
+  - type: input
+    id: device_rom
+    attributes:
+      label: "Dispositivo y Android / Device & OS (Android 13–16)"
+      placeholder: "Ej / e.g.: Infinix Note 50 Pro / Tecno Spark / Poco — XOS 16 / HiOS 14 / Android 14"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: root_manager
+    attributes:
+      label: "Entorno Root / Root & Manager"
+      options:
+        - "ReZygisk + Vector (Temp Root / Normal)"
+        - "Magisk + LSPosed"
+        - "KernelSU / APatch + LSPosed"
+        - "Otro / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Descripción detallada / What should it do?"
+      description: "Explica qué efecto, modificación o herramienta te gustaría tener y en qué parte del sistema (SystemUI, Launcher, Volumen, Bloqueo, Audio, etc.)."
+      placeholder: "Me gustaría un módulo que haga..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: "Referencias o capturas / Screenshots or Video (Opcional)"
+      placeholder: "Puedes pegar enlaces o arrastrar capturas aquí / Optional..."
+    validations:
+      required: false

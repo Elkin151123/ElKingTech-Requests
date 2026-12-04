@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📢 Canal Oficial Telegram (@ElKingTechSolutions)"
+    url: https://t.me/ElKingTechSolutions
+    about: "Novedades, lanzamientos Beta y soporte / Releases & community updates"
+  - name: "🐞 Reportar Bug — ElKing BlurUI"
+    url: https://github.com/Elkin151123/ElKingTech-BlurUI-TempRoot/issues/new?template=bug_report.yml
+    about: "Solo bugs de ElKing BlurUI / Bug reports specific to ElKing BlurUI"
+  - name: "🐞 Reportar Bug — ElKing StackRecents"
+    url: https://github.com/Elkin151123/ElKingTech-StackRecents-TempRoot/issues/new?template=bug_report.yml
+    about: "Solo bugs de ElKing StackRecents / Bug reports specific to ElKing StackRecents"
