@@ -27,13 +27,27 @@ body:
       required: true
 
   - type: dropdown
+    id: root_type
+    attributes:
+      label: "Tipo de Root / Root Type"
+      description: "Selecciona si usas Root Normal o Root Temporal para adaptar la arquitectura del módulo / Select Normal vs Temporary Root so we design the module safely for your setup."
+      options:
+        - "Root Temporal (Temp Root — DirtyFrag / DFRoot)"
+        - "Root Normal (Permanente / Permanent Root)"
+        - "Ambos / Both (Normal & Temp Root)"
+        - "Sin Root / Non-Root (App independiente)"
+    validations:
+      required: true
+
+  - type: dropdown
     id: root_manager
     attributes:
-      label: "Entorno Root / Root & Manager"
+      label: "Gestor de Root y LSPosed / Root & LSPosed Manager"
       options:
-        - "ReZygisk + Vector (Temp Root / Normal)"
+        - "ReZygisk + Vector"
         - "Magisk + LSPosed"
-        - "KernelSU / APatch + LSPosed"
+        - "KernelSU / KernelSU Next + LSPosed"
+        - "APatch + LSPosed"
         - "Otro / Other"
     validations:
       required: true
